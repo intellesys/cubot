@@ -2,19 +2,19 @@
 goog.provide('Blockly.Msg.fr');
 goog.require('Blockly.Msg');
 // Electron window
-Blockly.Msg.com1 = "⚠️ Choisir le port" ; 
-Blockly.Msg.com2 = "⚠️ Sélectionner un port !" ; 
-Blockly.Msg.check = "Vérification " ; 
-Blockly.Msg.upload = "Téléversement " ; 
+Blockly.Msg.com1 = "⚠️ Choisir le port" ;
+Blockly.Msg.com2 = "⚠️ Sélectionner un port !" ;
+Blockly.Msg.check = "Vérification " ;
+Blockly.Msg.upload = "Téléversement " ;
 Blockly.Msg.error = "🛑 ERREUR : Blocs non connectés " ;
 Blockly.Msg.verif = "⛔ Vérifier d'abord le programme !"
-Blockly.Msg.save = "Enregistrer au format " ; 
-Blockly.Msg.update = "Mise à jour" ; 
-Blockly.Msg.new_update = "Une nouvelle version est disponible, voulez-vous la télécharger et l'installer maintenant ?" ; 
-Blockly.Msg.yes = "oui" ; 
-Blockly.Msg.no = "non" ; 
-Blockly.Msg.uptodate = "✅ Votre version est à jour." ; 
-Blockly.Msg.download = "Téléchargement terminé, l'application va s'installer puis redémarrer..." 
+Blockly.Msg.save = "Enregistrer au format " ;
+Blockly.Msg.update = "Mise à jour" ;
+Blockly.Msg.new_update = "Une nouvelle version est disponible, voulez-vous la télécharger et l'installer maintenant ?" ;
+Blockly.Msg.yes = "oui" ;
+Blockly.Msg.no = "non" ;
+Blockly.Msg.uptodate = "✅ Votre version est à jour." ;
+Blockly.Msg.download = "Téléchargement terminé, l'application va s'installer puis redémarrer..."
 // commun à tous les blocs
 Blockly.Msg.HELPURL="https://ottodiy.com"; //ne pas traduire
 Blockly.Msg.pin="sur la broche";
@@ -67,7 +67,7 @@ Blockly.Msg.CAT_TEMP = "🌡️ Temperature"
 Blockly.Msg.CAT_LIGHT = "🌞 Light"
 Blockly.Msg.CAT_WATER = "💧 Water"
 Blockly.Msg.CAT_SOUND ="🎤 Noise"
-Blockly.Msg.CAT_GAS = "⛽ Gas" 
+Blockly.Msg.CAT_GAS = "⛽ Gas"
 Blockly.Msg.CAT_OLED_U8G = "▀ OLED";
 Blockly.Msg.CAT_NEOPIXEL = "☄ Neopixel";
 Blockly.Msg.CAT_NEOMATRIX = "🌈 NeoMatrix";
@@ -106,6 +106,9 @@ Blockly.Msg.CAT_OPENWEATHER="🌐 OpenWeather";
 Blockly.Msg.CAT_WIFISERVER="🌐 WiFi server";
 Blockly.Msg.CAT_TM1637="💡 DIGITS";
 Blockly.Msg.CAT_FIREBASE = "🌐 Firebase";
+Blockly.Msg.CAT_ESPNOW = "🌐 EspNow";
+Blockly.Msg.CAT_ALEXA = "🌐 Alexa";
+Blockly.Msg.CAT_RTC_INTERNAL = "⏲️ Internal Clock";
 
 //DISPALY 7 SEGMENT TM1637
 Blockly.Msg.TM1637_name = "TM1637 Display 7 segment.";
@@ -122,6 +125,8 @@ Blockly.Msg.M1637_fill = "Leading zeros";
 Blockly.Msg.M1637_digitsegment="Set segment array digit(0-3)";
 Blockly.Msg.M1637_value="Value";
 Blockly.Msg.M1637_arraysegment="Display segment array.";
+Blockly.Msg.M1637_points = "Points";
+
 
 //RTC DS3231
 Blockly.Msg.RTCDS3231_NAME="Init RTC DS3231.I2C pins";
@@ -138,6 +143,23 @@ Blockly.Msg.RTCDS3231_VALUES="value";
 Blockly.Msg.RTCDS3231_Name2="RTC DS3231.";
 Blockly.Msg.RTCDS3231_TEXT_DOFWEEK="Day of week in string";
 Blockly.Msg.RTCDS3231_TEXT_MONTH="Month in string ";
+
+//INTERNAL RTC ESP32
+Blockly.Msg.INTERNALRTC_NAME="Internal RTC";
+Blockly.Msg.INTERNALRTC_RTC="⏲️ Set Date & Time ";
+Blockly.Msg.INTERNALRTC_DAY="Day";
+Blockly.Msg.INTERNALRTC_MONTH="Month";
+Blockly.Msg.INTERNALRTC_YEAR="Year";
+Blockly.Msg.INTERNALRTC_HOUR="Hour";
+Blockly.Msg.INTERNALRTC_MINUTE="Minute";
+Blockly.Msg.INTERNALRTC_SECOND="Second";
+Blockly.Msg.INTERNALRTC_DOFWEEK="Day of week";
+Blockly.Msg.INTERNALRTC_VALUES="value";
+Blockly.Msg.INTERNALRTC_Name2="⏲️ RTC.";
+Blockly.Msg.INTERNALRTC_GETTIME="Get Time";
+Blockly.Msg.INTERNALRTC_GETDATE="Get Date";
+
+
 
 
 //wifi
@@ -480,6 +502,18 @@ Blockly.Msg.OTTO9_HUMANOID_URL = "https://wikifactory.com/+OttoDIY/humanoid";
 Blockly.Msg.OTTO9_CALIBRATION='étalonner ';
 Blockly.Msg.OTTO9_CALIBRATION_LEG='jambe ';
 Blockly.Msg.OTTO9_CALIBRATION_FOOT='pied ';
+Blockly.Msg.OTTO_WHEELS_TEXT = "wheels ";
+Blockly.Msg.OTTO_HEAD_TEXT = "head ";
+Blockly.Msg.OTTO_FRONT_TEXT = "front ";
+Blockly.Msg.OTTO_BACK_TEXT = "back ";
+Blockly.Msg.OTTO_HIP_TEXT = "hip ";
+Blockly.Msg.OTTO_HELLO_TEXT = "hello";
+Blockly.Msg.OTTO_JUMP_TEXT = "jump";
+Blockly.Msg.OTTO_SCARED_TEXT = "scared";
+Blockly.Msg.OTTO_WALK_TEXT = "walk";
+Blockly.Msg.OTTO_ROLL_TEXT = "roll";
+Blockly.Msg.OTTO_MODE_TEXT = " mode";
+Blockly.Msg.OTTO9_ARMS_TEXT = "arms ";
 Blockly.Msg.OTTO9_CALIBRATION_ARM='bras ';
 Blockly.Msg.OTTO9_CALIBRATION_TOOLTIP='use small positive and negative values iteratively,change gradually until is completely straight (90º)';
 Blockly.Msg.OTTO9_EEPROM_TEXT= 'save Trims on EEPROM';
@@ -722,10 +756,25 @@ Blockly.Msg.MP3OS_playsong = "Play track number";
 Blockly.Msg.MP3OS_playsongdirectory = "in folder number";
 Blockly.Msg.MP3OS_inject="Inject track number";
 
+//YK5300 MP3
+Blockly.Msg.MP3YK_name = "Mp3 YX5300";
+Blockly.Msg.MP3YK_init = "Init Mp3 YX5300.";
+Blockly.Msg.MP3YK_TX="Pin TX#";
+Blockly.Msg.MP3YK_RX="Pin RX#";
+Blockly.Msg.MP3YK_equalizer = "Set equalizer";
+Blockly.Msg.MP3YK_volumen = "Set volumen(0-30)";
+Blockly.Msg.MP3YK_operation = "Operation:";
+Blockly.Msg.MP3YK_check = "Check mp3.Need to be executed in main loop";
+Blockly.Msg.MP3YK_playsong = "Play track number";
+Blockly.Msg.MP3YK_playsongdirectory = "in folder number";
+Blockly.Msg.MP3YK_folderrepeat = "Play Folder repeat number";
+Blockly.Msg.MP3YK_songrepeat = "Play Track repeat number";
+Blockly.Msg.MP3YK_foldershuffle = "Play all files (1-random 0-none)";
+
 //Mu Vision
 
 /*Help*/
-Blockly.LKL_VS2_HELP_INIT = "initialize MU vision sensor, and choose the port.";     
+Blockly.LKL_VS2_HELP_INIT = "initialize MU vision sensor, and choose the port.";
 Blockly.LKL_VS2_HELP_VISION_LEVEL = 'Set the recognition level, the level increases, the false alarm rate decreases, and the recognition rate will decrease accordingly.';//'设置识别等级，等级升高，误报率降低，识别率也会相应降低';
 Blockly.LKL_VS2_HELP_VISION_ZOOM = 'Set the image zoom level, the level is raised, the farther the recognition distance is, the smaller the recognition angle is.';//'设置图像缩放等级，等级升高，识别距离越远，识别角度越小';
 
@@ -877,7 +926,7 @@ Blockly.Msg.SSERIAL_BT_ReadNum="Serial BT Lire un nombre";
 Blockly.Msg.SSERIAL_BT_ReadString="Serial BT Lire un texte";
 Blockly.Msg.SSERIAL_BT_Readlf="jusqu'au saut de ligne";
 
-// SOFTWARE SERIAL 
+// SOFTWARE SERIAL
 Blockly.Msg.SSERIAL_Init="Initialiser SoftwareSerial";
 Blockly.Msg.SSERIAL_TX="Pin TX#";
 Blockly.Msg.SSERIAL_RX="Pin RX#";
@@ -892,7 +941,7 @@ Blockly.Msg.SSERIAL_ReadNum="SoftwareSerial Lire un nombre";
 Blockly.Msg.SSERIAL_ReadString="SoftwareSerial Lire un texte";
 Blockly.Msg.SSERIAL_Readlf="jusqu'au saut de ligne";
 
-// SERIAL 
+// SERIAL
 Blockly.Msg.SERIAL_Init="Initialiser Serial ";
 Blockly.Msg.SERIAL_TX="Pin TX#";
 Blockly.Msg.SERIAL_RX="Pin RX#";
@@ -911,6 +960,8 @@ Blockly.Msg.SERIAL_Readlf="jusqu'au saut de ligne";
 Blockly.Msg.ST7735_name = "TFT";
 Blockly.Msg.ST7735_init = "Init TFT ST7735 1.8\" or 0.96\".";
 Blockly.Msg.ST7735_init2 = "Pins: SCL=SCK SDA=MOSI.";
+Blockly.Msg.ST7735_PIN_SCL = "SCL=SCK";
+Blockly.Msg.ST7735_PIN_SDA = "SDA=MOSI";
 Blockly.Msg.ST7735_PIN_CS = "CS Pin";
 Blockly.Msg.ST7735_PIN_RST = "RST or RES Pin";
 Blockly.Msg.ST7735_PIN_DC = "A0 or DC Pin";
@@ -1003,6 +1054,9 @@ Blockly.Msg.RFID_READED = "Is RFID card readed?";
 Blockly.Msg.RFID_CARD_READED = "Value of the read card";
 Blockly.Msg.RFID_CHECK_CARD = "Is RFID card read equal to the validation card";
 Blockly.Msg.RFID_CHECK_CARD2 = "?";
+Blockly.Msg.RFID_PIN_SCK = "SCK";
+Blockly.Msg.RFID_PIN_MISO = "MISO";
+Blockly.Msg.RFID_PIN_MOSI = "MOSI";
 
 //NFC PN532
 Blockly.Msg.NFC_name = "💳 NFC ";
@@ -1295,7 +1349,7 @@ Blockly.Msg.TEXT_TRIM = "trim spaces from ";
 Blockly.Msg.TEXT_TRIM_TOOLTIP = "Return a copy of the text with spaces removed from one or both ends.";
 
 //Conversions
-Blockly.Msg.CONV_tochar="Casting to char "; 
+Blockly.Msg.CONV_tochar="Casting to char ";
 Blockly.Msg.CONV_toString="Convert to String ";
 Blockly.Msg.CONV_decimal="Number of decimals";
 Blockly.Msg.CONV_tobyte="Casting to Byte ";
@@ -1313,3 +1367,23 @@ Blockly.Msg.RE_READ="Read Value";
 Blockly.Msg.RE_WRITE="Write Value";
 Blockly.Msg.RE_Button="Button";
 Blockly.Msg.RE_Pressed="pressed?";
+
+//ESP-NOW
+Blockly.Msg.ESPNOW_init = "Init the protocol. Node";
+Blockly.Msg.ESPNOW_msg_received = "When a message is received";
+Blockly.Msg.ESPNOW_send_all = "Send the message to all nodes.";
+Blockly.Msg.ESPNOW_send_mac = "Send the message to the mac: ";
+Blockly.Msg.ESPNOW_fill_int = "Fill the Int param of the struct to:";
+Blockly.Msg.ESPNOW_fill_float = "Fill the Float param of the struct to:";
+Blockly.Msg.ESPNOW_fill_text = "Fill the Text param of the struct to:";
+Blockly.Msg.ESPNOW_read_node = "Id node received";
+Blockly.Msg.ESPNOW_read_param_int = "Param Int received";
+Blockly.Msg.ESPNOW_read_param_float = "Param Float received";
+Blockly.Msg.ESPNOW_read_param_text = "Param Text received";
+
+//ALEXA
+Blockly.Msg.Alexa_init = "Alexa.Device number:";
+Blockly.Msg.Alexa_init2 = "Name:";
+Blockly.Msg.Alexa_cb = "When a Alexa message is received from device:";
+Blockly.Msg.Alexa_Loop = "Manage the Alexa connection.Loop";
+Blockly.Msg.Alexa_Param = "Get parameter";

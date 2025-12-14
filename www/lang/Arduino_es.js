@@ -93,6 +93,7 @@ Blockly.Msg.CAT_DFRobot_SHIELD_LCDKEYPAD = "📟 LCD Grove";
 Blockly.Msg.CAT_AUDIO = "🔉 Audio";
 Blockly.Msg.CAT_DFPLAYER = "🔊 MP3 DFMini";
 Blockly.Msg.CAT_OPENSMART = "🔊 MP3 OpenSmart";
+Blockly.Msg.CAT_YX5300 = "🔊 MP3 YX5300";
 Blockly.Msg.CAT_RADIO_TEA5767="📻 Radio";
 Blockly.Msg.CAT_CAMERAS = "📷 Cámaras";
 Blockly.Msg.CAT_MUVISION = "👁️ MuVision";
@@ -115,6 +116,9 @@ Blockly.Msg.CAT_OPENWEATHER="🌐 OpenWeather";
 Blockly.Msg.CAT_WIFISERVER="🌐 WiFi server";
 Blockly.Msg.CAT_TM1637="💡 DIGITS";
 Blockly.Msg.CAT_FIREBASE = "🌐 Firebase";
+Blockly.Msg.CAT_ESPNOW = "🌐 EspNow";
+Blockly.Msg.CAT_ALEXA = "🌐 Alexa";
+Blockly.Msg.CAT_RTC_INTERNAL = "⏲️ RTC interno";
 
 //DISPALY 7 SEGMENT TM1637
 Blockly.Msg.TM1637_name = "TM1637 Display 7 segmentos";
@@ -131,6 +135,7 @@ Blockly.Msg.M1637_fill = "Leading zeros";
 Blockly.Msg.M1637_digitsegment="Set segment array digit(0-3)";
 Blockly.Msg.M1637_value="Valor";
 Blockly.Msg.M1637_arraysegment="Display segment array.";
+Blockly.Msg.M1637_points = "Puntos";
 
 //RTC DS3231
 Blockly.Msg.RTCDS3231_NAME="Inicializar RTC DS3231.Pines I2C";
@@ -147,6 +152,21 @@ Blockly.Msg.RTCDS3231_VALUES="Valor";
 Blockly.Msg.RTCDS3231_Name2="RTC DS3231.";
 Blockly.Msg.RTCDS3231_TEXT_DOFWEEK="Día de la semana como string";
 Blockly.Msg.RTCDS3231_TEXT_MONTH="Mes como string ";
+
+//INTERNAL RTC ESP32
+Blockly.Msg.INTERNALRTC_NAME="Internal RTC";
+Blockly.Msg.INTERNALRTC_RTC="Fijar fecha y hora";
+Blockly.Msg.INTERNALRTC_DAY="Día";
+Blockly.Msg.INTERNALRTC_MONTH="Mes";
+Blockly.Msg.INTERNALRTC_YEAR="Año";
+Blockly.Msg.INTERNALRTC_HOUR="Hora";
+Blockly.Msg.INTERNALRTC_MINUTE="Minutos";
+Blockly.Msg.INTERNALRTC_SECOND="Segundos";
+Blockly.Msg.INTERNALRTC_DOFWEEK="Día de la semana";
+Blockly.Msg.INTERNALRTC_VALUES="Valor";
+Blockly.Msg.INTERNALRTC_Name2="⏲️ RTC.";
+Blockly.Msg.INTERNALRTC_GETTIME="Obtener la hora";
+Blockly.Msg.INTERNALRTC_GETDATE="Obtener la fecha";
 
 //Wireless
 Blockly.Msg.esp8266_init_tooltip = "inicialización del módulo wifi y conexión con los parámetros indicados";
@@ -180,7 +200,7 @@ Blockly.Msg.LKL_MODE = 'se detecta en el pin';
 // FIELDDROPDOWN
 Blockly.Msg.note = [["DO \u2083", "261"], ["RE \u2083", "293"], ["MI \u2083", "329"], ["FA \u2083", "349"], ["SOL \u2083", "392"], ["LA \u2083", "440"], ["SI \u2083", "493"], ["DO \u2084", "523 "], [" RE \u2084 "," 587 "], [" MI \u2084 "," 659 "], [" FA \u2084 "," 698 "], [" SOL \u2084 "," 784 "] , ["LA \u2084", "880"]];
 Blockly.Msg.tempo = [["\u266B", "125"], ["\u266A", "250"], ["\u2669", "500"], ["𝅗𝅥", "1000"], ["𝅝", "2000"]];
-Blockly.Msg.on_off = [["on", "LOW"], ["off", "HIGH"]];
+Blockly.Msg.on_off = [["ON", "HIGH"], ["OFF", "LOW"]];
 Blockly.Msg.menublink = [[" lentamente "," 1000 "], [" rápido "," 100 "]];
 Blockly.Msg.AV_AR = [[Blockly.Msg.AV, "FORWARD"], [Blockly.Msg.AR, "BACKWARD"]]; // do not translate
 Blockly.Msg.times = [["segundos", "s"], ["milisegundos", "m"], ["microsegundos", "u"]];
@@ -194,7 +214,7 @@ Blockly.Msg.colonne = [[ "1", "0"], [ "2", "1"], [ "3", "2"], [ "4", "3"], [ "5 
 Blockly.Msg.FIELDDROPDOWN_ONOFF = [["encender", Blockly.Msg.high], ["apagar", Blockly.Msg.low]];
 Blockly.Msg.FIELDDROPDOWN_ONOFF_matrice = [["1", "true"], ["0", "false"]];
 Blockly.Msg.FIELDDROPDOWN_av_ar = [[Blockly.Msg.AV, Blockly.Msg.high], [Blockly.Msg.AR, Blockly.Msg.low]];
-Blockly.Msg.LKL_DROPDOWN = [[' flanco ascendente ',' RISING '], [' flanco descendente ',' FALLING '], [' estado cambiante ',' CAMBIO '], [' estado bajo ', Blockly. Msg.low]];
+Blockly.Msg.LKL_DROPDOWN = [['rising edge', 'RISING'], ['falling edge', 'FALLING'], ['changing state', 'CHANGE'],['HIGH state','HIGH'], ['LOW state','LOW']];
 Blockly.Msg.irq = [['borde ascendente', 'Pin.IRQ_RISING'], ['borde descendente', 'Pin.IRQ_FALLING'], ['estado alto', 'Pin.IRQ_HIGH_LEVEL'], ["estado bajo "," Pin.IRQ_LOW_LEVEL "]];
 Blockly.Msg.menudht = [[" humedad "," h "], [" temperatura "," t "]];
 Blockly.Msg.couleur = [["azul", "azul"], ["amarillo", "amarillo"], ["rojo", "rojo"], ["verde", "verde"]];
@@ -777,6 +797,21 @@ Blockly.Msg.MP3OS_playsong = "Play track number";
 Blockly.Msg.MP3OS_playsongdirectory = "in folder number";
 Blockly.Msg.MP3OS_inject="Inject track number";
 
+//YK5300 MP3
+Blockly.Msg.MP3YK_name = "Mp3 YX5300";
+Blockly.Msg.MP3YK_init = "Inicializar Mp3 YX5300.";
+Blockly.Msg.MP3YK_TX="Pin TX#";
+Blockly.Msg.MP3YK_RX="Pin RX#";
+Blockly.Msg.MP3YK_equalizer = "Equalizador";
+Blockly.Msg.MP3YK_volumen = "Volumen(0-30)";
+Blockly.Msg.MP3YK_operation = "Operacion:";
+Blockly.Msg.MP3YK_check = "Loop.";
+Blockly.Msg.MP3YK_playsong = "Ejecutar pista numero";
+Blockly.Msg.MP3YK_playsongdirectory = "en numero de carpeta";
+Blockly.Msg.MP3YK_folderrepeat = "Ejecutar repetidamente carpeta";
+Blockly.Msg.MP3YK_songrepeat = "Ejecutar repetidamente pista";
+Blockly.Msg.MP3YK_foldershuffle = "Ejecutar todo(1-aleatorio 0-nada)";
+
 
 //Mu Vision
 
@@ -921,6 +956,8 @@ Blockly.LKL_VS2_WRITE = "write";                                    //"写入";
 Blockly.Msg.ST7735_name = "TFT";
 Blockly.Msg.ST7735_init = "Ini TFT ST7735 1.8\" or 0.96\".";
 Blockly.Msg.ST7735_init2 = "Pines: SCL=SCK SDA=MOSI.";
+Blockly.Msg.ST7735_PIN_SCL = "SCL=SCK";
+Blockly.Msg.ST7735_PIN_SDA = "SDA=MOSI";
 Blockly.Msg.ST7735_PIN_CS = "CS Pin";
 Blockly.Msg.ST7735_PIN_RST = "RST or RES Pin";
 Blockly.Msg.ST7735_PIN_DC = "A0 or DC Pin";
@@ -1011,6 +1048,9 @@ Blockly.Msg.RFID_READED = "¿Tarjeta RFIS leida?";
 Blockly.Msg.RFID_CARD_READED = "Valor de la tarjeta leida";
 Blockly.Msg.RFID_CHECK_CARD = "¿Es la tarjeta leida igual a la de validación";
 Blockly.Msg.RFID_CHECK_CARD2 = "?";
+Blockly.Msg.RFID_PIN_SCK = "SCK";
+Blockly.Msg.RFID_PIN_MISO = "MISO";
+Blockly.Msg.RFID_PIN_MOSI = "MOSI";
 
 //NFC PN532
 Blockly.Msg.NFC_name = "💳 NFC ";
@@ -1324,5 +1364,25 @@ Blockly.Msg.RE_READ="Read Value";
 Blockly.Msg.RE_WRITE="Write Value";
 Blockly.Msg.RE_Button="Button";
 Blockly.Msg.RE_Pressed="pressed?";
+
+//ESP-NOW
+Blockly.Msg.ESPNOW_init = "Inicialización del protocolo. Nodo";
+Blockly.Msg.ESPNOW_msg_received = "Cuando se recibe un mensaje";
+Blockly.Msg.ESPNOW_send_all = "Enviar a todos los nodos.";
+Blockly.Msg.ESPNOW_send_mac = "Enviar al nodo con MAC: ";
+Blockly.Msg.ESPNOW_fill_int = "Rellenar el parametro Int a:";
+Blockly.Msg.ESPNOW_fill_float = "Rellenar el parametro Float a:";
+Blockly.Msg.ESPNOW_fill_text = "Rellenar el parametro de Texto a:";
+Blockly.Msg.ESPNOW_read_node = "Id del Nodo recibido";
+Blockly.Msg.ESPNOW_read_param_int = "Parametro Int recibido";
+Blockly.Msg.ESPNOW_read_param_float = "Parametro Float recibido";
+Blockly.Msg.ESPNOW_read_param_text = "Parametro Texto recibido";
+
+//ALEXA
+Blockly.Msg.Alexa_init = "Alexa.Numero de dispositivo:";
+Blockly.Msg.Alexa_init2 = "Nombre:";
+Blockly.Msg.Alexa_cb = "Cuando un mensaje de Alexa es recibido:";
+Blockly.Msg.Alexa_Loop = "Gestión de la conexión del Alexa.Loop";
+Blockly.Msg.Alexa_Param = "Obtener el valor de:";
 
 

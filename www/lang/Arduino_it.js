@@ -76,6 +76,7 @@ Blockly.Msg.CAT_CCS811 = "CO2 CCS811";
 Blockly.Msg.CAT_Displays = "📺 Display";
 Blockly.Msg.CAT_AUDIO = "♫ Audio";
 Blockly.Msg.CAT_OPENSMART = "MP3 OpenSmart";
+Blockly.Msg.CAT_YX5300 = "🔊 MP3 YX5300";
 Blockly.Msg.CAT_CAMERAS = "📷 Camera";
 Blockly.Msg.CAT_MUVISION = "MuVision";
 Blockly.Msg.CAT_OTTO_DIY = "⊟ Otto DIY";
@@ -122,6 +123,21 @@ Blockly.Msg.RTCDS3231_VALUES="valore";
 Blockly.Msg.RTCDS3231_Name2="RTC DS3231";
 Blockly.Msg.RTCDS3231_TEXT_DOFWEEK="Giorno della settimana (in lettere)";
 Blockly.Msg.RTCDS3231_TEXT_MONTH="Mese (in lettere)";
+
+//INTERNAL RTC ESP32
+Blockly.Msg.INTERNALRTC_NAME="Internal RTC";
+Blockly.Msg.INTERNALRTC_RTC="⏲️ Set Date & Time ";
+Blockly.Msg.INTERNALRTC_DAY="Day";
+Blockly.Msg.INTERNALRTC_MONTH="Month";
+Blockly.Msg.INTERNALRTC_YEAR="Year";
+Blockly.Msg.INTERNALRTC_HOUR="Hour";
+Blockly.Msg.INTERNALRTC_MINUTE="Minute";
+Blockly.Msg.INTERNALRTC_SECOND="Second";
+Blockly.Msg.INTERNALRTC_DOFWEEK="Day of week";
+Blockly.Msg.INTERNALRTC_VALUES="value";
+Blockly.Msg.INTERNALRTC_Name2="⏲️ RTC.";
+Blockly.Msg.INTERNALRTC_GETTIME="Get Time";
+Blockly.Msg.INTERNALRTC_GETDATE="Get Date";
 
 
 //Wireless
@@ -482,13 +498,25 @@ Blockly.Msg.OTTO9_DIY_URL = "https://www.ottodiy.com/academy";// do not translat
 Blockly.Msg.OTTO9_CALIBRATION='Calibra ';
 Blockly.Msg.OTTO9_CALIBRATION_LEG='Gamba ';
 Blockly.Msg.OTTO9_CALIBRATION_FOOT='Piede ';
+Blockly.Msg.OTTO_WHEELS_TEXT = "wheels ";
+Blockly.Msg.OTTO_HEAD_TEXT = "head ";
+Blockly.Msg.OTTO_FRONT_TEXT = "front ";
+Blockly.Msg.OTTO_BACK_TEXT = "back ";
+Blockly.Msg.OTTO_HIP_TEXT = "hip ";
+Blockly.Msg.OTTO_HELLO_TEXT = "hello";
+Blockly.Msg.OTTO_JUMP_TEXT = "jump";
+Blockly.Msg.OTTO_SCARED_TEXT = "scared";
+Blockly.Msg.OTTO_WALK_TEXT = "walk";
+Blockly.Msg.OTTO_ROLL_TEXT = "roll";
+Blockly.Msg.OTTO_MODE_TEXT = " mode";
+Blockly.Msg.OTTO9_ARMS_TEXT = "arms ";
 Blockly.Msg.OTTO9_CALIBRATION_TOOLTIP='Usa piccoli valori positivi e negativi in modo iterativo, cambia gradualmente fino a quando non va ben dritto (90º)';
 Blockly.Msg.OTTO9_EEPROM_TEXT= 'Salva Trims su EEPROM';
 Blockly.Msg.OTTO9_EEPROM_TOOLTIP= 'Usare solo una volta dopo che va ben dritto (90º), cancellare questo BLOCCO in seguito per continuare la programmazione';
 Blockly.Msg.OTTO9_MOVE_TEXT = "Sposta";
 Blockly.Msg.OTTO9_MOVE_TOOLTIP = "Movimenti base di Otto";
 Blockly.Msg.OTTO9_MOVE_CHOICE = [["↑ avanti", "FORWARD"], ["↓ indietro", "BACKWARD"], ["↺ gira a sinistra", "LEFT"], ["↻ gira a destra", "RIGHT"], ["piega a sinistra", "BENDLEFT"], ["piega a destra", "BENDRIGHT"], ["agita la gamba sinistra", "SHAKELEFT"], ["agita la gamba destra", "SHAKERIGHT"], ["su", "jump"]];
-Blockly.Msg.OTTO9_MOVEW_CHOICE = [["↑ avanti", "FORWARD"], ["↓ indietro", "BACKWARD"], ["↺ gira a sinistra", "LEFT"], ["↻ gira a destra", "RIGHT"]]; 
+Blockly.Msg.OTTO9_MOVEW_CHOICE = [["↑ avanti", "FORWARD"], ["↓ indietro", "BACKWARD"], ["↺ gira a sinistra", "LEFT"], ["↻ gira a destra", "RIGHT"]];
 Blockly.Msg.OTTO9_MOVE_SPEED_TEXT = "Velocità";
 Blockly.Msg.OTTO9_MOVE_SPEED_CHOICE = [["normale", "1000"],["lento", "2000"],["molto lento", "3000"] , ["veloce", "750"], ["molto veloce", "500"], ["velocissimo", "250"]];
 Blockly.Msg.OTTO9_MOVEW_SPEED_CHOICE = [["normale", "45"],["lento", "20"],["molto lento", "10"] , ["veloce", "60"], ["molto veloce", "90"]];
@@ -710,10 +738,25 @@ Blockly.Msg.MP3OS_playsong = "- Riproduci la traccia numero";
 Blockly.Msg.MP3OS_playsongdirectory = "nel numero di cartella";
 Blockly.Msg.MP3OS_inject="- Inserisci il numero di traccia";
 
+//YK5300 MP3
+Blockly.Msg.MP3YK_name = "Mp3 YX5300";
+Blockly.Msg.MP3YK_init = "Init Mp3 YX5300.";
+Blockly.Msg.MP3YK_TX="Pin TX#";
+Blockly.Msg.MP3YK_RX="Pin RX#";
+Blockly.Msg.MP3YK_equalizer = "Set equalizer";
+Blockly.Msg.MP3YK_volumen = "Set volumen(0-30)";
+Blockly.Msg.MP3YK_operation = "Operation:";
+Blockly.Msg.MP3YK_check = "Check mp3.Need to be executed in main loop";
+Blockly.Msg.MP3YK_playsong = "Play track number";
+Blockly.Msg.MP3YK_playsongdirectory = "in folder number";
+Blockly.Msg.MP3YK_folderrepeat = "Play Folder repeat number";
+Blockly.Msg.MP3YK_songrepeat = "Play Track repeat number";
+Blockly.Msg.MP3YK_foldershuffle = "Play all files (1-random 0-none)";
+
 //Mu Vision
 
 /*Help*/
-Blockly.LKL_VS2_HELP_INIT = "Initializza il sensore di visione e scegli la porta.";     
+Blockly.LKL_VS2_HELP_INIT = "Initializza il sensore di visione e scegli la porta.";
 Blockly.LKL_VS2_HELP_VISION_LEVEL = 'Imposta il livello di riconoscimento: se il livello aumenta, il tasso di falsi allarmi diminuisce, ma diminuirà il tasso di riconoscimento.';//'设置识别等级，等级升高，误报率降低，识别率也会相应降低';
 Blockly.LKL_VS2_HELP_VISION_ZOOM = 'Imposta il livello di zoom dell\'immagine: se il livello viene aumentato, maggiore è la distanza di riconoscimento, ma l\'angolo di riconoscimento sarà minore.';//'设置图像缩放等级，等级升高，识别距离越远，识别角度越小';
 
@@ -853,6 +896,8 @@ Blockly.LKL_VS2_WRITE = "scrivi";                                    //"写入";
 Blockly.Msg.ST7735_name = "TFT";
 Blockly.Msg.ST7735_init = "Inizializza TFT ST7735 1.8\".";
 Blockly.Msg.ST7735_init2 = "Pins: SCK - SDA.";
+Blockly.Msg.ST7735_PIN_SCL = "SCL=SCK";
+Blockly.Msg.ST7735_PIN_SDA = "SDA=MOSI";
 Blockly.Msg.ST7735_PIN_CS = "CS Pin";
 Blockly.Msg.ST7735_PIN_RST = "RST Pin";
 Blockly.Msg.ST7735_PIN_DC = "A0 Pin";
@@ -933,6 +978,9 @@ Blockly.Msg.RFID_READED = "La carta RFID è stata letta?";
 Blockly.Msg.RFID_CARD_READED = "Valore della carta letta";
 Blockly.Msg.RFID_CHECK_CARD = "La lettura della carta RFID è uguale a quella di convalida";
 Blockly.Msg.RFID_CHECK_CARD2 = "?";
+Blockly.Msg.RFID_PIN_SCK = "SCK";
+Blockly.Msg.RFID_PIN_MISO = "MISO";
+Blockly.Msg.RFID_PIN_MOSI = "MOSI";
 
 //NFC PN532
 Blockly.Msg.NFC_name = "💳 NFC ";
@@ -961,7 +1009,7 @@ Blockly.Msg.MouseMoveX="Posizione X";
 Blockly.Msg.MouseMoveY="Posizione Y";
 Blockly.Msg.MouseMoveW="Rotellina";
 
-// SOFTWARE SERIAL 
+// SOFTWARE SERIAL
 Blockly.Msg.SSERIAL_Init="Init SoftwareSerial";
 Blockly.Msg.SSERIAL_TX="Pin TX#";
 Blockly.Msg.SSERIAL_RX="Pin RX#";
